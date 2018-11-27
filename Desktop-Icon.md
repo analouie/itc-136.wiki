@@ -6,7 +6,8 @@ Cd Desktop
 2. 
 Vim stats.desktop
 
-3. Enter Below Information:
+3. 
+Enter Below Information:
 > [Desktop Entry]
 Version=0.1
 Name=Stats
@@ -41,3 +42,8 @@ sudo cp stats.sh /usr/local/bin/stats
 
 11.
 sudo chmod +x /usr/local/bin/stats
+
+
+[stats.desktop](https://github.com/analouie/itc-136/blob/master/stats.desktop)
+
+[Icon Image](https://github.com/analouie/itc-136/blob/master/hellokitty.png)
