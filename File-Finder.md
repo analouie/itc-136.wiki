@@ -1,8 +1,8 @@
 In terminal:
 
-Clone the repository to your local environment.
+Clone the [respository](https://github.com/analouie/itc-136/blob/master/filefinder.sh) to your local environment.
 
-To run script -- Type in terminal: bash "filefinder.sh"
+Run script -- Type in terminal: bash "filefinder.sh"
 
 Upon request, insert the file needing to be found.
 
